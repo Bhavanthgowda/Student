@@ -1,0 +1,15 @@
+{
+  "name": "campusflow-student-management",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "check": "node --check app.js && node --check public/script.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "newman": "^6.2.1"
+  }
+}
